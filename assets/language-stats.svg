@@ -8,8 +8,8 @@
   <g font-family="Segoe UI, Ubuntu, sans-serif" font-size="14">
     <text x="32" y="112" fill="#c0caf5">Python</text>
     <rect x="138" y="97" width="520" height="20" rx="10" fill="#24283b"/>
-    <rect x="138" y="97" width="167.7" height="20" rx="10" fill="#3572A5"/>
-    <text x="612" y="112" fill="#c0caf5" text-anchor="end">32.26%</text>
+    <rect x="138" y="97" width="167.8" height="20" rx="10" fill="#3572A5"/>
+    <text x="612" y="112" fill="#c0caf5" text-anchor="end">32.28%</text>
 
     <text x="32" y="146" fill="#c0caf5">Java</text>
     <rect x="138" y="131" width="520" height="20" rx="10" fill="#24283b"/>
@@ -18,13 +18,13 @@
 
     <text x="32" y="180" fill="#c0caf5">Kotlin</text>
     <rect x="138" y="165" width="520" height="20" rx="10" fill="#24283b"/>
-    <rect x="138" y="165" width="83.6" height="20" rx="10" fill="#A97BFF"/>
+    <rect x="138" y="165" width="83.5" height="20" rx="10" fill="#A97BFF"/>
     <text x="612" y="180" fill="#c0caf5" text-anchor="end">16.07%</text>
 
     <text x="32" y="214" fill="#c0caf5">Rust</text>
     <rect x="138" y="199" width="520" height="20" rx="10" fill="#24283b"/>
     <rect x="138" y="199" width="39.2" height="20" rx="10" fill="#dea584"/>
-    <text x="612" y="214" fill="#c0caf5" text-anchor="end">7.55%</text>
+    <text x="612" y="214" fill="#c0caf5" text-anchor="end">7.54%</text>
 
     <text x="32" y="248" fill="#c0caf5">JavaScript</text>
     <rect x="138" y="233" width="520" height="20" rx="10" fill="#24283b"/>
@@ -38,8 +38,8 @@
 
     <text x="32" y="316" fill="#c0caf5">Outras</text>
     <rect x="138" y="301" width="520" height="20" rx="10" fill="#24283b"/>
-    <rect x="138" y="301" width="32.5" height="20" rx="10" fill="#8fbcbb"/>
-    <text x="612" y="316" fill="#c0caf5" text-anchor="end">6.25%</text>
+    <rect x="138" y="301" width="32.4" height="20" rx="10" fill="#8fbcbb"/>
+    <text x="612" y="316" fill="#c0caf5" text-anchor="end">6.24%</text>
 
   </g>
 </svg>
