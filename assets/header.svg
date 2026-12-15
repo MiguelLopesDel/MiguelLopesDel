@@ -1,0 +1,56 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Miguel Lopes</title>
+  <desc id="desc">Desenvolvedor backend: Java, Kotlin, Rust e Minecraft modding.</desc>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#2a2f3a"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.82" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#f5a524" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#f5a524" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.1" cy="1" r="0.5">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rule" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#f5a524"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: "JetBrains Mono", "Fira Code", Consolas, "DejaVu Sans Mono", monospace; }
+      .sans { font-family: "Segoe UI", Ubuntu, "Helvetica Neue", Arial, sans-serif; }
+      .cursor { animation: blink 1.1s steps(1) infinite; }
+      .rise { animation: rise .9s ease-out both; }
+      .rise2 { animation: rise .9s .15s ease-out both; }
+      .rise3 { animation: rise .9s .3s ease-out both; }
+      @keyframes blink { 50% { opacity: 0; } }
+      @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="#0e1013"/>
+  <rect width="1200" height="300" rx="18" fill="url(#dots)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glow)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glow2)"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="17.5" stroke="#242833"/>
+
+  <g class="rise">
+    <text x="64" y="84" class="mono" font-size="16" fill="#2dd4bf">~/miguel <tspan fill="#6b7280">$</tspan> <tspan fill="#e7e5e4">whoami</tspan></text>
+  </g>
+  <g class="rise2">
+    <text x="62" y="158" class="sans" font-size="64" font-weight="800" fill="#f5f5f4" letter-spacing="-1.5">Miguel Lopes</text>
+    <rect x="64" y="178" width="132" height="4" rx="2" fill="url(#rule)"/>
+  </g>
+  <g class="rise3">
+    <text x="64" y="224" class="sans" font-size="21" fill="#a8a29e">Backend com <tspan fill="#f5a524" font-weight="700">Java</tspan>, <tspan fill="#f5a524" font-weight="700">Kotlin</tspan> e <tspan fill="#f5a524" font-weight="700">Rust</tspan> · Minecraft modding · ferramentas pra Linux</text>
+    <text x="64" y="262" class="mono" font-size="15" fill="#6b7280">building in public<tspan class="cursor" fill="#f5a524"> ▍</tspan></text>
+  </g>
+
+  <!-- decorative bracket mark -->
+  <g transform="translate(965 70)" class="mono" opacity="0.9">
+    <text x="0" y="120" font-size="150" font-weight="700" fill="#f5a524" fill-opacity="0.9">{</text>
+    <text x="96" y="120" font-size="150" font-weight="700" fill="#2dd4bf" fill-opacity="0.9">}</text>
+    <circle cx="80" cy="76" r="7" fill="#e7e5e4"/>
+  </g>
+</svg>

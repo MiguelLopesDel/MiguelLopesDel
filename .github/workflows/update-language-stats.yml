@@ -9,6 +9,7 @@ on:
       - main
     paths:
       - "scripts/update_language_stats.py"
+      - "scripts/update_contrib_charts.py"
       - ".github/workflows/update-language-stats.yml"
 
 permissions:
@@ -32,8 +33,13 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: update contribution charts
+        run: python3 scripts/update_contrib_charts.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: commit changes
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "Update language stats"
-          file_pattern: assets/language-stats.svg
+          commit_message: "Update profile stats"
+          file_pattern: assets/language-stats.svg assets/contrib-3d.svg assets/activity-graph.svg

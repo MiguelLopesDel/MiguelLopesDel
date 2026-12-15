@@ -1,65 +1,79 @@
-<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" width="360" align="right" alt="Ilustracao de computador">
-
-# Miguel Lopes
-
-Desenvolvedor focado em **Java**, **Kotlin**, **Minecraft modding**, APIs e arquitetura de software. Gosto de construir sistemas com codigo claro, bom dominio do problema e evolucao incremental.
-
-Atualmente curso **Ciencia da Computacao** no **ENIAC** e venho aprofundando estudos em sistemas distribuidos, engenharia de software e backend moderno.
-
-## Stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,kotlin,js,react,docker,git,spring,postgres,c,cpp,rust" alt="Java, Kotlin, JavaScript, React, Docker, Git, Spring, PostgreSQL, C, C++ e Rust" />
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Miguel Lopes: backend com Java, Kotlin e Rust, Minecraft modding e ferramentas pra Linux" />
 </p>
 
-**Backend:** Java, Kotlin, Spring, APIs REST, PostgreSQL  
-**Ferramentas:** Docker, Git, GitHub Actions  
-**Interesses:** Minecraft Forge, arquitetura, sistemas distribuidos, Go e Rust
-
-## Projetos em destaque
-
-| Projeto | Descricao | Stack |
-| --- | --- | --- |
-| [Transaction API - Desafio Itau](https://github.com/MiguelLopesDel/Transaction-Api-Desafio-Itau) | API de transacoes criada para resolver um desafio tecnico do Itau. | Java, Spring |
-| [API de Agendamento de Notificacoes](https://github.com/MiguelLopesDel/api-agendamento-notificacao) | API para agendar e gerenciar notificacoes. | Java, Spring |
-| [My Bad Apple](https://github.com/MiguelLopesDel/My-Bad-Apple) | Player de terminal para Bad Apple!! com renderizacao adaptada ao terminal. | Java |
-| [Btrfs Manager](https://github.com/MiguelLopesDel/Btrfs-Manager) | Experimento/ferramenta para gerenciamento de Btrfs. | Rust |
-| [Shorty](https://github.com/MiguelLopesDel/Shorty) | Encurtador de URLs. | Java |
-| [Wallet Transfer API](https://github.com/MiguelLopesDel/wallet-transfer-api) | API para fluxo de transferencia entre carteiras. | Java |
-| [Simple Auth Service Challenge](https://github.com/MiguelLopesDel/Simple-Auth-Service-Challenge) | Servico simples de autenticacao feito para desafio. | Java |
-
-## Linguagens
-
-<p>
-  <img src="assets/language-stats.svg" alt="Grafico de linguagens mais usadas: Python 33.79%, Java 29.42%, Rust 14.65%, JavaScript 10.72%, CSS 4.82%, Shell 3.13%, HTML e outras 3.47%" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/miguellopesdel"><img src="https://img.shields.io/badge/LinkedIn-1c2028?style=for-the-badge&logo=linkedin&logoColor=f5a524" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/Discord-gangs.-1c2028?style=for-the-badge&logo=discord&logoColor=f5a524" alt="Discord: gangs." />
+  <img src="https://komarev.com/ghpvc/?username=MiguelLopesDel&style=for-the-badge&color=f5a524&label=VISITAS" alt="Visitas ao perfil" />
 </p>
 
-## Em estudo
-
-- Arquitetura de sistemas distribuidos e escalabilidade.
-- Engenharia de software com foco em codigo sustentavel, entregas incrementais e boas praticas.
-- Go e Rust para ampliar repertorio em backend e sistemas.
-
-## Contato
+Gosto de construir sistemas com código claro, bom domínio do problema e evolução incremental: de APIs em **Spring** a ferramentas para o desktop Linux em **Rust** e **Python**, passando por mods de **Minecraft Forge**. Hoje estudo sistemas distribuídos, engenharia de software e backend moderno.
 
 <p>
-  <a href="https://github.com/MiguelLopesDel">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/miguellopesdel">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <img src="https://img.shields.io/badge/Discord-gangs.-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: gangs." />
+  <img src="https://skillicons.dev/icons?i=java,kotlin,rust,python,spring,postgres,docker,react,linux,git&theme=dark" alt="Java, Kotlin, Rust, Python, Spring, PostgreSQL, Docker, React, Linux e Git" />
 </p>
 
-## Atividade
+## ✦ Projetos em destaque
 
-<p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MiguelLopesDel&theme=tokyonight" alt="Resumo de contribuicoes no GitHub" />
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/MiguelLopesDel/klipe">klipe</a></h3>
+      App GTK4 que prepara clipes de vídeo para o Discord: corta, respeita o limite de tamanho e divide clipes longos. Instala com um comando.<br/><br/>
+      <img src="https://img.shields.io/badge/Python-1c2028?style=flat-square&logo=python&logoColor=f5a524" alt="Python" />
+      <img src="https://img.shields.io/badge/GTK4-1c2028?style=flat-square&logo=gtk&logoColor=2dd4bf" alt="GTK4" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/MiguelLopesDel/Iris">Iris</a></h3>
+      Biblioteca de fotos e vídeos self-hosted, com contas isoladas, app Android e busca semântica opcional.<br/><br/>
+      <img src="https://img.shields.io/badge/Python-1c2028?style=flat-square&logo=python&logoColor=f5a524" alt="Python" />
+      <img src="https://img.shields.io/badge/Self--hosted-1c2028?style=flat-square&logo=docker&logoColor=2dd4bf" alt="Self-hosted" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/MiguelLopesDel/lumen">lumen</a></h3>
+      Servidor de leitura self-hosted para light novels, web novels e livros.<br/><br/>
+      <img src="https://img.shields.io/badge/Rust-1c2028?style=flat-square&logo=rust&logoColor=f5a524" alt="Rust" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/MiguelLopesDel/memoria-takeout">memoria-takeout</a></h3>
+      Explore seu Google Takeout localmente: timeline pesquisável, padrões e YouTube. Nada sai da sua máquina.<br/><br/>
+      <img src="https://img.shields.io/badge/Spring_Boot-1c2028?style=flat-square&logo=springboot&logoColor=f5a524" alt="Spring Boot" />
+      <img src="https://img.shields.io/badge/React-1c2028?style=flat-square&logo=react&logoColor=2dd4bf" alt="React" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/MiguelLopesDel/My-Bad-Apple">My Bad Apple</a></h3>
+      Player de terminal para Bad Apple!!, com renderização kitty/sixel/half-block/ascii. Só <code>java -jar</code>.<br/><br/>
+      <img src="https://img.shields.io/badge/Java-1c2028?style=flat-square&logo=openjdk&logoColor=f5a524" alt="Java" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/MiguelLopesDel/ProjectEX-Prime">ProjectEX Prime</a></h3>
+      Port não oficial do ProjectEX para Forge 1.20.1, extensão do ProjectE.<br/><br/>
+      <img src="https://img.shields.io/badge/Java-1c2028?style=flat-square&logo=openjdk&logoColor=f5a524" alt="Java" />
+      <img src="https://img.shields.io/badge/Forge-1c2028?style=flat-square&logo=curseforge&logoColor=2dd4bf" alt="Minecraft Forge" />
+    </td>
+  </tr>
+</table>
+
+## ✦ Números
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MiguelLopesDel&show_icons=true&rank_icon=default&hide_border=true&border_radius=12&bg_color=0e1013&title_color=f5a524&text_color=e7e5e4&icon_color=2dd4bf&ring_color=f5a524&locale=pt-br" alt="Estatísticas do GitHub com nota" />
+  <img height="170" src="https://streak-stats.demolab.com?user=MiguelLopesDel&hide_border=true&border_radius=12&background=0e1013&stroke=242833&ring=f5a524&fire=f5a524&currStreakNum=f5f5f4&sideNums=f5f5f4&currStreakLabel=f5a524&sideLabels=a8a29e&dates=6b7280&locale=pt_BR" alt="Sequência de contribuições" />
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MiguelLopesDel/MiguelLopesDel/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MiguelLopesDel/MiguelLopesDel/output/github-contribution-grid-snake.svg">
-  <img alt="Animacao das contribuicoes no GitHub" src="https://raw.githubusercontent.com/MiguelLopesDel/MiguelLopesDel/output/github-contribution-grid-snake.svg">
-</picture>
+<p align="center">
+  <img width="100%" src="assets/activity-graph.svg" alt="Gráfico de atividade dos últimos 30 dias" />
+</p>
+
+<p align="center">
+  <img width="100%" src="assets/language-stats.svg" alt="Gráfico das linguagens mais usadas nos repositórios públicos" />
+</p>
+
+<p align="center">
+  <img width="100%" src="assets/contrib-3d.svg" alt="Calendário 3D das contribuições no último ano" />
+</p>

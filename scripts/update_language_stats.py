@@ -84,22 +84,22 @@ def percentage_rows(totals):
 
 
 def render_svg(rows):
-    width = 720
+    width = 1000
     height = 360
     label_x = 32
-    bar_x = 138
-    bar_width = 520
-    percent_x = 612
+    bar_x = 150
+    bar_width = 730
+    percent_x = 968
     first_y = 112
     gap = 34
 
     parts = [
-        '<svg width="720" height="360" viewBox="0 0 720 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">',
+        f'<svg width="{width}" height="{height}" viewBox="0 0 {width} {height}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">',
         '  <title id="title">Linguagens mais usadas</title>',
         '  <desc id="desc">Grafico com percentuais de linguagens usadas nos repositorios publicos.</desc>',
-        '  <rect width="720" height="360" rx="12" fill="#1a1b27"/>',
-        '  <text x="32" y="42" fill="#70a5fd" font-family="Segoe UI, Ubuntu, sans-serif" font-size="22" font-weight="700">Linguagens mais usadas</text>',
-        '  <text x="32" y="68" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">Distribuicao por linguagem</text>',
+        f'  <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="14" fill="#0e1013" stroke="#242833"/>',
+        '  <text x="32" y="44" fill="#f5a524" font-family="Segoe UI, Ubuntu, sans-serif" font-size="22" font-weight="700">Linguagens mais usadas</text>',
+        '  <text x="32" y="66" fill="#a8a29e" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">Distribuição por linguagem nos repositórios públicos</text>',
         "",
         '  <g font-family="Segoe UI, Ubuntu, sans-serif" font-size="14">',
     ]
@@ -111,10 +111,10 @@ def render_svg(rows):
         fill_width = round(bar_width * percent / 100, 1)
         parts.extend(
             [
-                f'    <text x="{label_x}" y="{y}" fill="#c0caf5">{escape(language)}</text>',
-                f'    <rect x="{bar_x}" y="{rect_y}" width="{bar_width}" height="20" rx="10" fill="#24283b"/>',
+                f'    <text x="{label_x}" y="{y}" fill="#e7e5e4">{escape(language)}</text>',
+                f'    <rect x="{bar_x}" y="{rect_y}" width="{bar_width}" height="20" rx="10" fill="#1c2028"/>',
                 f'    <rect x="{bar_x}" y="{rect_y}" width="{fill_width}" height="20" rx="10" fill="{color}"/>',
-                f'    <text x="{percent_x}" y="{y}" fill="#c0caf5" text-anchor="end">{percent:.2f}%</text>',
+                f'    <text x="{percent_x}" y="{y}" fill="#e7e5e4" text-anchor="end">{percent:.2f}%</text>',
                 "",
             ]
         )
