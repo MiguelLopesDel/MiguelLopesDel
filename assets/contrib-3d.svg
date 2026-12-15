@@ -1,6 +1,6 @@
 <svg width="980" height="520" viewBox="0 0 980 520" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">Calendário 3D de contribuições</title>
-  <desc id="desc">2178 contribuições no último ano; sequência atual de 19 dias.</desc>
+  <desc id="desc">2179 contribuições no último ano; sequência atual de 19 dias.</desc>
   <rect x="0.5" y="0.5" width="979" height="519" rx="14" fill="#0e1013" stroke="#242833"/>
   <text x="32" y="46" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#f5a524">Contribuições</text>
   <text x="32" y="70" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#a8a29e">Últimos 12 meses</text>
@@ -680,9 +680,9 @@
     <polygon points="478.0,334.0 490.0,338.8 490.0,340.8 478.0,336.0" fill="#111419"/>
     <polygon points="502.0,334.0 490.0,338.8 490.0,340.8 502.0,336.0" fill="#0c0d11"/>
     <polygon points="490.0,329.2 502.0,334.0 490.0,338.8 478.0,334.0" fill="#1c2028"/>
-    <polygon points="508.0,275.2 520.0,280.0 520.0,340.8 508.0,336.0" fill="#9d885f"/>
-    <polygon points="532.0,275.2 520.0,280.0 520.0,340.8 532.0,336.0" fill="#6b5c41"/>
-    <polygon points="520.0,270.4 532.0,275.2 520.0,280.0 508.0,275.2" fill="#fedb9a"/>
+    <polygon points="508.0,275.5 520.0,280.3 520.0,340.8 508.0,336.0" fill="#9d875f"/>
+    <polygon points="532.0,275.5 520.0,280.3 520.0,340.8 532.0,336.0" fill="#6b5c40"/>
+    <polygon points="520.0,270.7 532.0,275.5 520.0,280.3 508.0,275.5" fill="#feda99"/>
     <polygon points="538.0,334.0 550.0,338.8 550.0,340.8 538.0,336.0" fill="#111419"/>
     <polygon points="562.0,334.0 550.0,338.8 550.0,340.8 562.0,336.0" fill="#0c0d11"/>
     <polygon points="550.0,329.2 562.0,334.0 550.0,338.8 538.0,334.0" fill="#1c2028"/>
@@ -698,9 +698,9 @@
     <polygon points="658.0,334.0 670.0,338.8 670.0,340.8 658.0,336.0" fill="#111419"/>
     <polygon points="682.0,334.0 670.0,338.8 670.0,340.8 682.0,336.0" fill="#0c0d11"/>
     <polygon points="670.0,329.2 682.0,334.0 670.0,338.8 658.0,334.0" fill="#1c2028"/>
-    <polygon points="493.0,290.8 505.0,295.6 505.0,346.8 493.0,342.0" fill="#9c7b45"/>
-    <polygon points="517.0,290.8 505.0,295.6 505.0,346.8 517.0,342.0" fill="#69542f"/>
-    <polygon points="505.0,286.0 517.0,290.8 505.0,295.6 493.0,290.8" fill="#fbc770"/>
+    <polygon points="493.0,290.2 505.0,295.0 505.0,346.8 493.0,342.0" fill="#9c7d47"/>
+    <polygon points="517.0,290.2 505.0,295.0 505.0,346.8 517.0,342.0" fill="#695430"/>
+    <polygon points="505.0,285.4 517.0,290.2 505.0,295.0 493.0,290.2" fill="#fbc972"/>
     <polygon points="523.0,321.7 535.0,326.5 535.0,346.8 523.0,342.0" fill="#6c490f"/>
     <polygon points="547.0,321.7 535.0,326.5 535.0,346.8 547.0,342.0" fill="#49310a"/>
     <polygon points="535.0,316.9 547.0,321.7 535.0,326.5 523.0,321.7" fill="#ae7518"/>
@@ -806,9 +806,9 @@
     <polygon points="568.0,326.9 580.0,331.7 580.0,376.8 568.0,372.0" fill="#9a7435"/>
     <polygon points="592.0,326.9 580.0,331.7 580.0,376.8 592.0,372.0" fill="#694f24"/>
     <polygon points="580.0,322.1 592.0,326.9 580.0,331.7 568.0,326.9" fill="#f9bb55"/>
-    <polygon points="598.0,357.7 610.0,362.5 610.0,376.8 598.0,372.0" fill="#593b0c"/>
-    <polygon points="622.0,357.7 610.0,362.5 610.0,376.8 622.0,372.0" fill="#3c2808"/>
-    <polygon points="610.0,352.9 622.0,357.7 610.0,362.5 598.0,357.7" fill="#8f5f13"/>
+    <polygon points="598.0,370.0 610.0,374.8 610.0,376.8 598.0,372.0" fill="#111419"/>
+    <polygon points="622.0,370.0 610.0,374.8 610.0,376.8 622.0,372.0" fill="#0c0d11"/>
+    <polygon points="610.0,365.2 622.0,370.0 610.0,374.8 598.0,370.0" fill="#1c2028"/>
     <polygon points="628.0,332.4 640.0,337.2 640.0,376.8 628.0,372.0" fill="#996d26"/>
     <polygon points="652.0,332.4 640.0,337.2 640.0,376.8 652.0,372.0" fill="#684a1a"/>
     <polygon points="640.0,327.6 652.0,332.4 640.0,337.2 628.0,332.4" fill="#f7b03d"/>
@@ -824,9 +824,9 @@
     <polygon points="748.0,370.0 760.0,374.8 760.0,376.8 748.0,372.0" fill="#111419"/>
     <polygon points="772.0,370.0 760.0,374.8 760.0,376.8 772.0,372.0" fill="#0c0d11"/>
     <polygon points="760.0,365.2 772.0,370.0 760.0,374.8 748.0,370.0" fill="#1c2028"/>
-    <polygon points="583.0,326.8 595.0,331.6 595.0,382.8 583.0,378.0" fill="#9c7b45"/>
-    <polygon points="607.0,326.8 595.0,331.6 595.0,382.8 607.0,378.0" fill="#69542f"/>
-    <polygon points="595.0,322.0 607.0,326.8 595.0,331.6 583.0,326.8" fill="#fbc770"/>
+    <polygon points="583.0,326.2 595.0,331.0 595.0,382.8 583.0,378.0" fill="#9c7d47"/>
+    <polygon points="607.0,326.2 595.0,331.0 595.0,382.8 607.0,378.0" fill="#695430"/>
+    <polygon points="595.0,321.4 607.0,326.2 595.0,331.0 583.0,326.2" fill="#fbc972"/>
     <polygon points="613.0,376.0 625.0,380.8 625.0,382.8 613.0,378.0" fill="#111419"/>
     <polygon points="637.0,376.0 625.0,380.8 625.0,382.8 637.0,378.0" fill="#0c0d11"/>
     <polygon points="625.0,371.2 637.0,376.0 625.0,380.8 613.0,376.0" fill="#1c2028"/>
@@ -1085,9 +1085,9 @@
     <polygon points="853.0,389.2 865.0,394.0 865.0,454.8 853.0,450.0" fill="#9d885f"/>
     <polygon points="877.0,389.2 865.0,394.0 865.0,454.8 877.0,450.0" fill="#6b5c41"/>
     <polygon points="865.0,384.4 877.0,389.2 865.0,394.0 853.0,389.2" fill="#fedb9a"/>
-    <polygon points="883.0,413.4 895.0,418.2 895.0,454.8 883.0,450.0" fill="#99691d"/>
-    <polygon points="907.0,413.4 895.0,418.2 895.0,454.8 907.0,450.0" fill="#674714"/>
-    <polygon points="895.0,408.6 907.0,413.4 895.0,418.2 883.0,413.4" fill="#f6aa2f"/>
+    <polygon points="883.0,411.8 895.0,416.6 895.0,454.8 883.0,450.0" fill="#996b21"/>
+    <polygon points="907.0,411.8 895.0,416.6 895.0,454.8 907.0,450.0" fill="#674917"/>
+    <polygon points="895.0,407.0 907.0,411.8 895.0,416.6 883.0,411.8" fill="#f6ad36"/>
     <polygon points="778.0,403.1 790.0,407.9 790.0,460.8 778.0,456.0" fill="#9c7e4a"/>
     <polygon points="802.0,403.1 790.0,407.9 790.0,460.8 802.0,456.0" fill="#695532"/>
     <polygon points="790.0,398.3 802.0,403.1 790.0,407.9 778.0,403.1" fill="#fbcb77"/>
@@ -1107,7 +1107,7 @@
     <polygon points="832.0,404.0 820.0,408.8 820.0,472.8 832.0,468.0" fill="#6b5e47"/>
     <polygon points="820.0,399.2 832.0,404.0 820.0,408.8 808.0,404.0" fill="#ffe1a8"/>
   </g>
-  <text x="680" y="70" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#f5a524">2.178</text>
+  <text x="680" y="70" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#f5a524">2.179</text>
   <text x="680" y="88" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#a8a29e">contribuições no último ano</text>
   <text x="680" y="122" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#2dd4bf">19 dias</text>
   <text x="680" y="140" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#a8a29e">sequência atual</text>
