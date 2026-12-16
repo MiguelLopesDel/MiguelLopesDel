@@ -1,6 +1,6 @@
 <svg width="980" height="520" viewBox="0 0 980 520" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">Calendário 3D de contribuições</title>
-  <desc id="desc">2179 contribuições no último ano; sequência atual de 19 dias.</desc>
+  <desc id="desc">2193 contribuições no último ano; sequência atual de 19 dias.</desc>
   <rect x="0.5" y="0.5" width="979" height="519" rx="14" fill="#0e1013" stroke="#242833"/>
   <text x="32" y="46" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#f5a524">Contribuições</text>
   <text x="32" y="70" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#a8a29e">Últimos 12 meses</text>
@@ -1085,9 +1085,9 @@
     <polygon points="853.0,389.2 865.0,394.0 865.0,454.8 853.0,450.0" fill="#9d885f"/>
     <polygon points="877.0,389.2 865.0,394.0 865.0,454.8 877.0,450.0" fill="#6b5c41"/>
     <polygon points="865.0,384.4 877.0,389.2 865.0,394.0 853.0,389.2" fill="#fedb9a"/>
-    <polygon points="883.0,411.8 895.0,416.6 895.0,454.8 883.0,450.0" fill="#996b21"/>
-    <polygon points="907.0,411.8 895.0,416.6 895.0,454.8 907.0,450.0" fill="#674917"/>
-    <polygon points="895.0,407.0 907.0,411.8 895.0,416.6 883.0,411.8" fill="#f6ad36"/>
+    <polygon points="883.0,398.8 895.0,403.6 895.0,454.8 883.0,450.0" fill="#9c7b45"/>
+    <polygon points="907.0,398.8 895.0,403.6 895.0,454.8 907.0,450.0" fill="#69542f"/>
+    <polygon points="895.0,394.0 907.0,398.8 895.0,403.6 883.0,398.8" fill="#fbc770"/>
     <polygon points="778.0,403.1 790.0,407.9 790.0,460.8 778.0,456.0" fill="#9c7e4a"/>
     <polygon points="802.0,403.1 790.0,407.9 790.0,460.8 802.0,456.0" fill="#695532"/>
     <polygon points="790.0,398.3 802.0,403.1 790.0,407.9 778.0,403.1" fill="#fbcb77"/>
@@ -1097,6 +1097,9 @@
     <polygon points="838.0,402.0 850.0,406.8 850.0,460.8 838.0,456.0" fill="#9c7f4d"/>
     <polygon points="862.0,402.0 850.0,406.8 850.0,460.8 862.0,456.0" fill="#6a5634"/>
     <polygon points="850.0,397.2 862.0,402.0 850.0,406.8 838.0,402.0" fill="#fccd7c"/>
+    <polygon points="868.0,454.0 880.0,458.8 880.0,460.8 868.0,456.0" fill="#111419"/>
+    <polygon points="892.0,454.0 880.0,458.8 880.0,460.8 892.0,456.0" fill="#0c0d11"/>
+    <polygon points="880.0,449.2 892.0,454.0 880.0,458.8 868.0,454.0" fill="#1c2028"/>
     <polygon points="793.0,423.8 805.0,428.6 805.0,466.8 793.0,462.0" fill="#996b21"/>
     <polygon points="817.0,423.8 805.0,428.6 805.0,466.8 817.0,462.0" fill="#674917"/>
     <polygon points="805.0,419.0 817.0,423.8 805.0,428.6 793.0,423.8" fill="#f6ad36"/>
@@ -1107,7 +1110,7 @@
     <polygon points="832.0,404.0 820.0,408.8 820.0,472.8 832.0,468.0" fill="#6b5e47"/>
     <polygon points="820.0,399.2 832.0,404.0 820.0,408.8 808.0,404.0" fill="#ffe1a8"/>
   </g>
-  <text x="680" y="70" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#f5a524">2.179</text>
+  <text x="680" y="70" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#f5a524">2.193</text>
   <text x="680" y="88" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#a8a29e">contribuições no último ano</text>
   <text x="680" y="122" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#2dd4bf">19 dias</text>
   <text x="680" y="140" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#a8a29e">sequência atual</text>
