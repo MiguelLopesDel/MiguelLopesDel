@@ -1,6 +1,6 @@
 <svg width="1000" height="320" viewBox="0 0 1000 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">Atividade nos últimos 30 dias</title>
-  <desc id="desc">868 contribuições em 29 dos últimos 30 dias.</desc>
+  <desc id="desc">859 contribuições em 28 dos últimos 30 dias.</desc>
   <defs>
     <linearGradient id="fill" x1="0" x2="0" y1="0" y2="1">
       <stop offset="0" stop-color="#f5a524" stop-opacity="0.35"/>
@@ -9,7 +9,7 @@
   </defs>
   <rect x="0.5" y="0.5" width="999" height="319" rx="14" fill="#0e1013" stroke="#242833"/>
   <text x="32" y="44" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#f5a524">Atividade</text>
-  <text x="32" y="66" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#a8a29e">Últimos 30 dias · 868 contribuições em 29 dias</text>
+  <text x="32" y="66" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#a8a29e">Últimos 30 dias · 859 contribuições em 28 dias</text>
   <line x1="56" x2="972" y1="272.0" y2="272.0" stroke="#242833" stroke-dasharray="0"/>
   <text x="44" y="276.0" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b7280" text-anchor="end">0</text>
   <line x1="56" x2="972" y1="225.0" y2="225.0" stroke="#242833" stroke-dasharray="3 5"/>
@@ -20,42 +20,41 @@
   <text x="44" y="135.0" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b7280" text-anchor="end">150</text>
   <line x1="56" x2="972" y1="84.0" y2="84.0" stroke="#242833" stroke-dasharray="3 5"/>
   <text x="44" y="88.0" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b7280" text-anchor="end">200</text>
-  <path d="M56.0,262.6 C61.3,263.9 77.1,269.5 87.6,270.1 C98.1,270.7 108.6,266.2 119.2,266.4 C129.7,266.5 140.2,270.4 150.8,271.1 C161.3,271.7 171.8,270.6 182.3,270.1 C192.9,269.6 203.4,272.0 213.9,268.2 C224.5,264.3 235.0,249.6 245.5,246.6 C256.0,243.6 266.6,246.2 277.1,250.4 C287.6,254.6 298.2,272.0 308.7,272.0 C319.2,269.2 329.7,237.5 340.3,233.5 C350.8,229.4 361.3,262.4 371.9,247.6 C382.4,232.7 392.9,142.9 403.4,144.2 C414.0,145.4 424.5,241.5 435.0,255.1 C445.6,268.7 456.1,229.5 466.6,225.9 C477.1,222.3 487.7,227.2 498.2,233.5 C508.7,239.7 519.3,257.9 529.8,263.5 C540.3,269.2 550.9,267.3 561.4,267.3 C571.9,267.3 582.4,266.4 593.0,263.5 C603.5,260.7 614.0,255.7 624.6,250.4 C635.1,245.1 645.6,238.6 656.1,231.6 C666.7,224.5 677.2,208.4 687.7,208.1 C698.3,207.8 708.8,223.4 719.3,229.7 C729.8,236.0 740.4,241.5 750.9,245.7 C761.4,249.9 772.0,259.5 782.5,255.1 C793.0,250.7 803.5,234.4 814.1,219.4 C824.6,204.3 835.1,160.5 845.7,164.8 C856.2,169.2 866.7,231.4 877.2,245.7 C887.8,259.9 898.3,247.4 908.8,250.4 C919.4,253.4 929.9,260.6 940.4,263.5 C950.9,266.5 966.7,267.5 972.0,268.2 L972.0,272 L56.0,272 Z" fill="url(#fill)"/>
-  <path d="M56.0,262.6 C61.3,263.9 77.1,269.5 87.6,270.1 C98.1,270.7 108.6,266.2 119.2,266.4 C129.7,266.5 140.2,270.4 150.8,271.1 C161.3,271.7 171.8,270.6 182.3,270.1 C192.9,269.6 203.4,272.0 213.9,268.2 C224.5,264.3 235.0,249.6 245.5,246.6 C256.0,243.6 266.6,246.2 277.1,250.4 C287.6,254.6 298.2,272.0 308.7,272.0 C319.2,269.2 329.7,237.5 340.3,233.5 C350.8,229.4 361.3,262.4 371.9,247.6 C382.4,232.7 392.9,142.9 403.4,144.2 C414.0,145.4 424.5,241.5 435.0,255.1 C445.6,268.7 456.1,229.5 466.6,225.9 C477.1,222.3 487.7,227.2 498.2,233.5 C508.7,239.7 519.3,257.9 529.8,263.5 C540.3,269.2 550.9,267.3 561.4,267.3 C571.9,267.3 582.4,266.4 593.0,263.5 C603.5,260.7 614.0,255.7 624.6,250.4 C635.1,245.1 645.6,238.6 656.1,231.6 C666.7,224.5 677.2,208.4 687.7,208.1 C698.3,207.8 708.8,223.4 719.3,229.7 C729.8,236.0 740.4,241.5 750.9,245.7 C761.4,249.9 772.0,259.5 782.5,255.1 C793.0,250.7 803.5,234.4 814.1,219.4 C824.6,204.3 835.1,160.5 845.7,164.8 C856.2,169.2 866.7,231.4 877.2,245.7 C887.8,259.9 898.3,247.4 908.8,250.4 C919.4,253.4 929.9,260.6 940.4,263.5 C950.9,266.5 966.7,267.5 972.0,268.2" stroke="#f5a524" stroke-width="2.5" stroke-linejoin="round" fill="none"/>
-  <circle cx="56.0" cy="262.6" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
-  <circle cx="87.6" cy="270.1" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
-  <circle cx="119.2" cy="266.4" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
-  <circle cx="150.8" cy="271.1" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
-  <circle cx="182.3" cy="270.1" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
-  <circle cx="213.9" cy="268.2" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
-  <circle cx="245.5" cy="246.6" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
-  <circle cx="277.1" cy="250.4" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
-  <circle cx="340.3" cy="233.5" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
-  <circle cx="371.9" cy="247.6" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
-  <circle cx="403.4" cy="144.2" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
-  <circle cx="435.0" cy="255.1" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
-  <circle cx="466.6" cy="225.9" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
-  <circle cx="498.2" cy="233.5" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
-  <circle cx="529.8" cy="263.5" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
-  <circle cx="561.4" cy="267.3" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
-  <circle cx="593.0" cy="263.5" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
-  <circle cx="624.6" cy="250.4" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
-  <circle cx="656.1" cy="231.6" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
-  <circle cx="687.7" cy="208.1" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
-  <circle cx="719.3" cy="229.7" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
-  <circle cx="750.9" cy="245.7" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
-  <circle cx="782.5" cy="255.1" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
-  <circle cx="814.1" cy="219.4" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
-  <circle cx="845.7" cy="164.8" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
-  <circle cx="877.2" cy="245.7" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
-  <circle cx="908.8" cy="250.4" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
-  <circle cx="940.4" cy="263.5" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
-  <circle cx="972.0" cy="268.2" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
-  <text x="56.0" y="300" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b7280" text-anchor="middle">18 nov</text>
-  <text x="213.9" y="300" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b7280" text-anchor="middle">23 nov</text>
-  <text x="371.9" y="300" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b7280" text-anchor="middle">28 nov</text>
-  <text x="529.8" y="300" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b7280" text-anchor="middle">3 dez</text>
-  <text x="687.7" y="300" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b7280" text-anchor="middle">8 dez</text>
-  <text x="845.7" y="300" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b7280" text-anchor="middle">13 dez</text>
-  <text x="972.0" y="300" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b7280" text-anchor="middle">17 dez</text>
+  <path d="M56.0,270.1 C61.3,269.5 77.1,266.2 87.6,266.4 C98.1,266.5 108.6,270.4 119.2,271.1 C129.7,271.7 140.2,270.6 150.8,270.1 C161.3,269.6 171.8,272.0 182.3,268.2 C192.9,264.3 203.4,249.6 213.9,246.6 C224.5,243.6 235.0,246.2 245.5,250.4 C256.0,254.6 266.6,272.0 277.1,272.0 C287.6,269.2 298.2,237.5 308.7,233.5 C319.2,229.4 329.7,262.4 340.3,247.6 C350.8,232.7 361.3,142.9 371.9,144.2 C382.4,145.4 392.9,241.5 403.4,255.1 C414.0,268.7 424.5,229.5 435.0,225.9 C445.6,222.3 456.1,227.2 466.6,233.5 C477.1,239.7 487.7,257.9 498.2,263.5 C508.7,269.2 519.3,267.3 529.8,267.3 C540.3,267.3 550.9,266.4 561.4,263.5 C571.9,260.7 582.4,255.7 593.0,250.4 C603.5,245.1 614.0,238.6 624.6,231.6 C635.1,224.5 645.6,208.4 656.1,208.1 C666.7,207.8 677.2,223.4 687.7,229.7 C698.3,236.0 708.8,241.5 719.3,245.7 C729.8,249.9 740.4,259.5 750.9,255.1 C761.4,250.7 772.0,234.4 782.5,219.4 C793.0,204.3 803.5,160.5 814.1,164.8 C824.6,169.2 835.1,231.4 845.7,245.7 C856.2,259.9 866.7,247.4 877.2,250.4 C887.8,253.4 898.3,260.7 908.8,263.5 C919.4,266.4 929.9,265.9 940.4,267.3 C950.9,268.7 966.7,271.2 972.0,272.0 L972.0,272 L56.0,272 Z" fill="url(#fill)"/>
+  <path d="M56.0,270.1 C61.3,269.5 77.1,266.2 87.6,266.4 C98.1,266.5 108.6,270.4 119.2,271.1 C129.7,271.7 140.2,270.6 150.8,270.1 C161.3,269.6 171.8,272.0 182.3,268.2 C192.9,264.3 203.4,249.6 213.9,246.6 C224.5,243.6 235.0,246.2 245.5,250.4 C256.0,254.6 266.6,272.0 277.1,272.0 C287.6,269.2 298.2,237.5 308.7,233.5 C319.2,229.4 329.7,262.4 340.3,247.6 C350.8,232.7 361.3,142.9 371.9,144.2 C382.4,145.4 392.9,241.5 403.4,255.1 C414.0,268.7 424.5,229.5 435.0,225.9 C445.6,222.3 456.1,227.2 466.6,233.5 C477.1,239.7 487.7,257.9 498.2,263.5 C508.7,269.2 519.3,267.3 529.8,267.3 C540.3,267.3 550.9,266.4 561.4,263.5 C571.9,260.7 582.4,255.7 593.0,250.4 C603.5,245.1 614.0,238.6 624.6,231.6 C635.1,224.5 645.6,208.4 656.1,208.1 C666.7,207.8 677.2,223.4 687.7,229.7 C698.3,236.0 708.8,241.5 719.3,245.7 C729.8,249.9 740.4,259.5 750.9,255.1 C761.4,250.7 772.0,234.4 782.5,219.4 C793.0,204.3 803.5,160.5 814.1,164.8 C824.6,169.2 835.1,231.4 845.7,245.7 C856.2,259.9 866.7,247.4 877.2,250.4 C887.8,253.4 898.3,260.7 908.8,263.5 C919.4,266.4 929.9,265.9 940.4,267.3 C950.9,268.7 966.7,271.2 972.0,272.0" stroke="#f5a524" stroke-width="2.5" stroke-linejoin="round" fill="none"/>
+  <circle cx="56.0" cy="270.1" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="87.6" cy="266.4" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="119.2" cy="271.1" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="150.8" cy="270.1" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="182.3" cy="268.2" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="213.9" cy="246.6" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="245.5" cy="250.4" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="308.7" cy="233.5" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="340.3" cy="247.6" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="371.9" cy="144.2" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="403.4" cy="255.1" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="435.0" cy="225.9" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="466.6" cy="233.5" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="498.2" cy="263.5" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="529.8" cy="267.3" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="561.4" cy="263.5" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="593.0" cy="250.4" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="624.6" cy="231.6" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="656.1" cy="208.1" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="687.7" cy="229.7" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="719.3" cy="245.7" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="750.9" cy="255.1" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="782.5" cy="219.4" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="814.1" cy="164.8" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="845.7" cy="245.7" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="877.2" cy="250.4" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="908.8" cy="263.5" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="940.4" cy="267.3" r="3.5" fill="#0e1013" stroke="#2dd4bf" stroke-width="2"/>
+  <text x="56.0" y="300" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b7280" text-anchor="middle">19 nov</text>
+  <text x="213.9" y="300" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b7280" text-anchor="middle">24 nov</text>
+  <text x="371.9" y="300" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b7280" text-anchor="middle">29 nov</text>
+  <text x="529.8" y="300" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b7280" text-anchor="middle">4 dez</text>
+  <text x="687.7" y="300" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b7280" text-anchor="middle">9 dez</text>
+  <text x="845.7" y="300" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b7280" text-anchor="middle">14 dez</text>
+  <text x="972.0" y="300" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#6b7280" text-anchor="middle">18 dez</text>
 </svg>
