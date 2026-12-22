@@ -1,6 +1,6 @@
 <svg width="980" height="520" viewBox="0 0 980 520" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">Calendário 3D de contribuições</title>
-  <desc id="desc">2282 contribuições no último ano; sequência atual de 26 dias.</desc>
+  <desc id="desc">2283 contribuições no último ano; sequência atual de 26 dias.</desc>
   <rect x="0.5" y="0.5" width="979" height="519" rx="14" fill="#0e1013" stroke="#242833"/>
   <text x="32" y="46" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#f5a524">Contribuições</text>
   <text x="32" y="70" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#a8a29e">Últimos 12 meses</text>
@@ -1085,9 +1085,9 @@
     <polygon points="853.0,401.5 865.0,406.3 865.0,454.8 853.0,450.0" fill="#9b783e"/>
     <polygon points="877.0,401.5 865.0,406.3 865.0,454.8 877.0,450.0" fill="#69512a"/>
     <polygon points="865.0,396.7 877.0,401.5 865.0,406.3 853.0,401.5" fill="#fac264"/>
-    <polygon points="883.0,429.7 895.0,434.5 895.0,454.8 883.0,450.0" fill="#6c490f"/>
-    <polygon points="907.0,429.7 895.0,434.5 895.0,454.8 907.0,450.0" fill="#49310a"/>
-    <polygon points="895.0,424.9 907.0,429.7 895.0,434.5 883.0,429.7" fill="#ae7518"/>
+    <polygon points="883.0,425.4 895.0,430.2 895.0,454.8 883.0,450.0" fill="#7a5211"/>
+    <polygon points="907.0,425.4 895.0,430.2 895.0,454.8 907.0,450.0" fill="#52370c"/>
+    <polygon points="895.0,420.6 907.0,425.4 895.0,430.2 883.0,425.4" fill="#c4841c"/>
     <polygon points="778.0,417.8 790.0,422.6 790.0,460.8 778.0,456.0" fill="#996b21"/>
     <polygon points="802.0,417.8 790.0,422.6 790.0,460.8 802.0,456.0" fill="#674917"/>
     <polygon points="790.0,413.0 802.0,417.8 790.0,422.6 778.0,417.8" fill="#f6ad36"/>
@@ -1107,7 +1107,7 @@
     <polygon points="832.0,440.1 820.0,444.9 820.0,472.8 832.0,468.0" fill="#593c0d"/>
     <polygon points="820.0,435.3 832.0,440.1 820.0,444.9 808.0,440.1" fill="#d58f1f"/>
   </g>
-  <text x="680" y="70" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#f5a524">2.282</text>
+  <text x="680" y="70" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#f5a524">2.283</text>
   <text x="680" y="88" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#a8a29e">contribuições no último ano</text>
   <text x="680" y="122" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#2dd4bf">26 dias</text>
   <text x="680" y="140" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#a8a29e">sequência atual</text>
