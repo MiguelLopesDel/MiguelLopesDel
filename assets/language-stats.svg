@@ -23,7 +23,7 @@
 
     <text x="32" y="214" fill="#e7e5e4">Rust</text>
     <rect x="150" y="199" width="730" height="20" rx="10" fill="#1c2028"/>
-    <rect x="150" y="199" width="51.2" height="20" rx="10" fill="#dea584"/>
+    <rect x="150" y="199" width="51.1" height="20" rx="10" fill="#dea584"/>
     <text x="968" y="214" fill="#e7e5e4" text-anchor="end">7.01%</text>
 
     <text x="32" y="248" fill="#e7e5e4">JavaScript</text>
