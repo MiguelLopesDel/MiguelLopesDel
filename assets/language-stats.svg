@@ -8,28 +8,28 @@
   <g font-family="Segoe UI, Ubuntu, sans-serif" font-size="14">
     <text x="32" y="112" fill="#e7e5e4">Java</text>
     <rect x="150" y="97" width="730" height="20" rx="10" fill="#1c2028"/>
-    <rect x="150" y="97" width="333.6" height="20" rx="10" fill="#b07219"/>
-    <text x="968" y="112" fill="#e7e5e4" text-anchor="end">45.70%</text>
+    <rect x="150" y="97" width="332.5" height="20" rx="10" fill="#b07219"/>
+    <text x="968" y="112" fill="#e7e5e4" text-anchor="end">45.54%</text>
 
     <text x="32" y="146" fill="#e7e5e4">Python</text>
     <rect x="150" y="131" width="730" height="20" rx="10" fill="#1c2028"/>
-    <rect x="150" y="131" width="191.2" height="20" rx="10" fill="#3572A5"/>
-    <text x="968" y="146" fill="#e7e5e4" text-anchor="end">26.19%</text>
+    <rect x="150" y="131" width="190.9" height="20" rx="10" fill="#3572A5"/>
+    <text x="968" y="146" fill="#e7e5e4" text-anchor="end">26.15%</text>
 
     <text x="32" y="180" fill="#e7e5e4">Kotlin</text>
     <rect x="150" y="165" width="730" height="20" rx="10" fill="#1c2028"/>
-    <rect x="150" y="165" width="85.1" height="20" rx="10" fill="#A97BFF"/>
-    <text x="968" y="180" fill="#e7e5e4" text-anchor="end">11.65%</text>
+    <rect x="150" y="165" width="86.6" height="20" rx="10" fill="#A97BFF"/>
+    <text x="968" y="180" fill="#e7e5e4" text-anchor="end">11.87%</text>
 
     <text x="32" y="214" fill="#e7e5e4">Rust</text>
     <rect x="150" y="199" width="730" height="20" rx="10" fill="#1c2028"/>
-    <rect x="150" y="199" width="50.3" height="20" rx="10" fill="#dea584"/>
-    <text x="968" y="214" fill="#e7e5e4" text-anchor="end">6.89%</text>
+    <rect x="150" y="199" width="50.1" height="20" rx="10" fill="#dea584"/>
+    <text x="968" y="214" fill="#e7e5e4" text-anchor="end">6.87%</text>
 
     <text x="32" y="248" fill="#e7e5e4">JavaScript</text>
     <rect x="150" y="233" width="730" height="20" rx="10" fill="#1c2028"/>
-    <rect x="150" y="233" width="32.6" height="20" rx="10" fill="#f1e05a"/>
-    <text x="968" y="248" fill="#e7e5e4" text-anchor="end">4.46%</text>
+    <rect x="150" y="233" width="32.7" height="20" rx="10" fill="#f1e05a"/>
+    <text x="968" y="248" fill="#e7e5e4" text-anchor="end">4.48%</text>
 
     <text x="32" y="282" fill="#e7e5e4">CSS</text>
     <rect x="150" y="267" width="730" height="20" rx="10" fill="#1c2028"/>
@@ -38,8 +38,8 @@
 
     <text x="32" y="316" fill="#e7e5e4">Outras</text>
     <rect x="150" y="301" width="730" height="20" rx="10" fill="#1c2028"/>
-    <rect x="150" y="301" width="28.4" height="20" rx="10" fill="#8fbcbb"/>
-    <text x="968" y="316" fill="#e7e5e4" text-anchor="end">3.89%</text>
+    <rect x="150" y="301" width="28.3" height="20" rx="10" fill="#8fbcbb"/>
+    <text x="968" y="316" fill="#e7e5e4" text-anchor="end">3.87%</text>
 
   </g>
 </svg>
