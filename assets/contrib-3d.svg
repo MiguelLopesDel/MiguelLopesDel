@@ -1,6 +1,6 @@
 <svg width="980" height="520" viewBox="0 0 980 520" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">Calendário 3D de contribuições</title>
-  <desc id="desc">2605 contribuições no último ano; sequência atual de 36 dias.</desc>
+  <desc id="desc">2606 contribuições no último ano; sequência atual de 36 dias.</desc>
   <rect x="0.5" y="0.5" width="979" height="519" rx="14" fill="#0e1013" stroke="#242833"/>
   <text x="32" y="46" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#f5a524">Contribuições</text>
   <text x="32" y="70" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#a8a29e">Últimos 12 meses</text>
@@ -1112,11 +1112,11 @@
     <polygon points="808.0,441.0 820.0,445.8 820.0,472.8 808.0,468.0" fill="#825713"/>
     <polygon points="832.0,441.0 820.0,445.8 820.0,472.8 832.0,468.0" fill="#583b0d"/>
     <polygon points="820.0,436.2 832.0,441.0 820.0,445.8 808.0,441.0" fill="#d18c1e"/>
-    <polygon points="838.0,448.3 850.0,453.1 850.0,472.8 838.0,468.0" fill="#6a470f"/>
-    <polygon points="862.0,448.3 850.0,453.1 850.0,472.8 862.0,468.0" fill="#48300a"/>
-    <polygon points="850.0,443.5 862.0,448.3 850.0,453.1 838.0,448.3" fill="#ab7218"/>
+    <polygon points="838.0,444.2 850.0,449.0 850.0,472.8 838.0,468.0" fill="#775011"/>
+    <polygon points="862.0,444.2 850.0,449.0 850.0,472.8 862.0,468.0" fill="#51360b"/>
+    <polygon points="850.0,439.4 862.0,444.2 850.0,449.0 838.0,444.2" fill="#c0811b"/>
   </g>
-  <text x="680" y="70" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#f5a524">2.605</text>
+  <text x="680" y="70" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#f5a524">2.606</text>
   <text x="680" y="88" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#a8a29e">contribuições no último ano</text>
   <text x="680" y="122" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#2dd4bf">36 dias</text>
   <text x="680" y="140" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#a8a29e">sequência atual</text>
