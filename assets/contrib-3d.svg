@@ -1,6 +1,6 @@
 <svg width="980" height="520" viewBox="0 0 980 520" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">Calendário 3D de contribuições</title>
-  <desc id="desc">2603 contribuições no último ano; sequência atual de 35 dias.</desc>
+  <desc id="desc">2604 contribuições no último ano; sequência atual de 36 dias.</desc>
   <rect x="0.5" y="0.5" width="979" height="519" rx="14" fill="#0e1013" stroke="#242833"/>
   <text x="32" y="46" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#f5a524">Contribuições</text>
   <text x="32" y="70" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#a8a29e">Últimos 12 meses</text>
@@ -1112,15 +1112,15 @@
     <polygon points="808.0,441.0 820.0,445.8 820.0,472.8 808.0,468.0" fill="#825713"/>
     <polygon points="832.0,441.0 820.0,445.8 820.0,472.8 832.0,468.0" fill="#583b0d"/>
     <polygon points="820.0,436.2 832.0,441.0 820.0,445.8 808.0,441.0" fill="#d18c1e"/>
-    <polygon points="838.0,466.0 850.0,470.8 850.0,472.8 838.0,468.0" fill="#111419"/>
-    <polygon points="862.0,466.0 850.0,470.8 850.0,472.8 862.0,468.0" fill="#0c0d11"/>
-    <polygon points="850.0,461.2 862.0,466.0 850.0,470.8 838.0,466.0" fill="#1c2028"/>
+    <polygon points="838.0,454.1 850.0,458.9 850.0,472.8 838.0,468.0" fill="#573a0c"/>
+    <polygon points="862.0,454.1 850.0,458.9 850.0,472.8 862.0,468.0" fill="#3b2708"/>
+    <polygon points="850.0,449.3 862.0,454.1 850.0,458.9 838.0,454.1" fill="#8d5e13"/>
   </g>
-  <text x="680" y="70" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#f5a524">2.603</text>
+  <text x="680" y="70" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#f5a524">2.604</text>
   <text x="680" y="88" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#a8a29e">contribuições no último ano</text>
-  <text x="680" y="122" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#2dd4bf">35 dias</text>
+  <text x="680" y="122" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#2dd4bf">36 dias</text>
   <text x="680" y="140" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#a8a29e">sequência atual</text>
-  <text x="680" y="174" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#e7e5e4">35 dias</text>
+  <text x="680" y="174" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#e7e5e4">36 dias</text>
   <text x="680" y="192" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#a8a29e">maior sequência</text>
   <text x="680" y="226" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#e7e5e4">156</text>
   <text x="680" y="244" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#a8a29e">recorde em um dia (29 dez)</text>
